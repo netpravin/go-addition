@@ -21,3 +21,7 @@ func AddMultiple(numbers ...int) int {
 func subtract(a, b int) int {
 	return a - b
 }
+
+func AddDouble(a, b int) int {
+	return (a + b) * 2
+}
