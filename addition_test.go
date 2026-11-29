@@ -17,3 +17,11 @@ func TestSubtract(t *testing.T) {
 		t.Errorf("Expected 10, got %d", result)
 	}
 }
+
+func TestAddMultiple(t *testing.T) {
+	result := AddMultiple(10, 20, 30, 40)
+
+	if result != 100 {
+		t.Errorf("Expected 100, got %d", result)
+	}
+}

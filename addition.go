@@ -1,13 +1,23 @@
 package addition
 
-func Add(a int, b int) int {
+func Add(a, b int) int {
 	return a + b
 }
 
-func AddThree(a int, b int, c int) int {
+func AddThree(a, b, c int) int {
 	return a + b + c
 }
 
-func subtract(a int, b int) int {
+func AddMultiple(numbers ...int) int {
+	total := 0
+
+	for _, number := range numbers {
+		total += number
+	}
+
+	return total
+}
+
+func subtract(a, b int) int {
 	return a - b
 }
