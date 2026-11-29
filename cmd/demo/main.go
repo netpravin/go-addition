@@ -2,8 +2,7 @@ package main
 
 import (
 	"fmt"
-
-	"github.com/netpravin/go-addition"
+	"github.com/netpravin/go-addition/v2"
 )
 
 func main() {

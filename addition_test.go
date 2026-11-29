@@ -3,10 +3,10 @@ package addition
 import "testing"
 
 func TestAdd(t *testing.T) {
-	result := Add(10, 20)
+	result := Add(10.5, 20.5)
 
-	if result != 30 {
-		t.Errorf("Expected 30, got %d", result)
+	if result != 31.0 {
+		t.Errorf("Expected 31.0, got %f", result)
 	}
 }
 

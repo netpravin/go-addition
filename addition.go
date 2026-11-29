@@ -1,6 +1,6 @@
 package addition
 
-func Add(a, b int) int {
+func Add(a, b float64) float64 {
 	return a + b
 }
 
